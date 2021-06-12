@@ -5,8 +5,8 @@ API 명세서
 ### BASE URL : http://3.37.7.7:3000
 
 ## User
-* [`/user/join` - 회원가입](회원가입)
-* [`/user/login` - 로그인](로그인)
+* [`/auth/join` - 회원가입](회원가입)
+* [`/auth/login` - 로그인](로그인)
 
 ## Goods
 * [`/goods` - 경매상품 등록](경매상품등록)
